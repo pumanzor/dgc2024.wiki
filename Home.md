@@ -19,7 +19,7 @@ Requisitos
 
 Metas y objetivos
 
-Proporcionar las herramientas y conocimientos para comprender, evaluar y diseñar sistemas seguros** en ambientes TI empresariales privados y publicos.
+Proporcionar las herramientas y transferir conocimientos para comprender, evaluar y diseñar sistemas seguros** en ambientes TI empresariales privados y publicos.
 
 
 ***
