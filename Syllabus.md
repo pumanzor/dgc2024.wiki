@@ -13,11 +13,9 @@ El curso está dirigido principalmente a estudiantes de Diplomado en Gestion de 
 
 > Objetivos de la unidad (S.O.) :
 
-Identificar los factores de riesgos en los sistemas operativos tales como a existencia de puertas traseras falta de instalación de parches, deshabilitación de servicios y uso de políticas por defecto que no tienen como primer objetivo la seguridad.
+Principios de Seguridad, Thread Model, 
 
 > Objetivos SubUnidad (S.O.)
-
-Identificar vulnerabilidades comunes y ver como los sistemas operativos se protegen se considerarán sistemas tipo Windows y tipo Linux instalación y configuración segura de sistemas operativos.
 
 **Seguridad de los Sistemas Operativos**
 
