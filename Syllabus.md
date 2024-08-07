@@ -63,4 +63,4 @@ Identificar los riesgos inherentes a las parametrizaciones inseguras en los prin
 La nota final de la asignatura se compone de las siguientes evaluaciones:
 
 - Evaluación parcial 1 (40%)
-- Evaluación parcial 2 (60%)
+- Labs/Homework/Papers 2 (60%)
