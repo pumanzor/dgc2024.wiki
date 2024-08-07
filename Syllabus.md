@@ -2,7 +2,7 @@
 
 La Seguridad Informática estudia el diseño e implementación de sistemas informáticos seguros. Las clases cubren modelos de amenazas, ataques que comprometen la seguridad y técnicas para lograr seguridad, basadas en documentos de investigación recientes. Los temas incluyen seguridad del sistema operativo (SO), capacidades, control de flujo de información, protocolos de red y seguridad del hardware. 
 
-El curso está dirigido principalmente a estudiantes de Magister en Ciberseguridad que deseen aprender en detalle cómo construir sistemas informáticos seguros y como tambien tecnicas de defensa en entornos de Red.
+El curso está dirigido principalmente a estudiantes de Diplomado en Gestion de Ciberdefensa que deseen aprender en detalle cómo construir sistemas informáticos seguros y como tambien tecnicas de defensa en entornos de Red.
 
 
 ## UNIDAD N° 1
