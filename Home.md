@@ -3,7 +3,7 @@ Welcome to the System & DB Sec DGC 2024 wiki!
 
 ***
 
-Este es el sitio oficial del curso **Seguridad en Sistemas y Base de datos** del Diplomado en Gestion de Ciberseguridad 1ra Ed.
+Este es el sitio oficial del curso **Seguridad en Sistemas y Base de datos** del Diplomado en Gestion en Ciberdefensa 1ra Ed.
 
 
 Para ver los contenidos y infomacion link costado derecho -->
