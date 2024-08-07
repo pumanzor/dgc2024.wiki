@@ -21,11 +21,11 @@ Identificar vulnerabilidades comunes y ver como los sistemas operativos se prote
 
 **Seguridad de los Sistemas Operativos**
 
-1. Configuración segura de sistemas operativos (Estándar- Build para Linux y Windows).
-2. Gestión de archivos seguros.
-3. Máquinas Virtuales y Contenedores.
-4. Sistemas de respaldo y recuperación.
-5. Sistemas de protección del entorno (Antimalwares, antivirus, DLP, Drive Encryption)
+1. Principios de Diseño en Seguridad informatico
+2. Computer Security Foundations.
+3. IAM
+4. Kerberos
+5. SELinux
 
 ***
 
