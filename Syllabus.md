@@ -19,8 +19,8 @@ Principios de Seguridad, Thread Model,
 
 **Seguridad de los Sistemas Operativos**
 
-1. Principios de Diseño en Seguridad informatico
-2. Computer Security Foundations.
+1. Computer Security Foundations.
+2. Principios de Diseño en sistemas 
 3. IAM
 4. Kerberos
 5. SELinux
