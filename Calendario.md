@@ -1,6 +1,6 @@
 <table>
 <tr><td> Fecha </td><td>Hora</td><td> Lectura</td><td> Recursos</td></tr>
-<tr><td> Sabado 17 de Agosto </td><td> 08:00 - 09:30 </td><td>Seguridad Sistemas</td><td><a href=https://github.com/pumanzor/ssec2024/wiki/Lectura-1>Lectura 1</a></td></tr>
+<tr><td> Sabado 17 de Agosto </td><td> 08:00 - 09:30 </td><td>Seguridad Sistemas</td><td><a href=https://github.com/pumanzor/dgc2024/wiki/Lectura-1>Lectura 1</a></td></tr>
 <tr><td> Sabado 17 de Agosto </td><td> 09:30 - 09:45 </td><td>Recreo</td></tr>
 <tr><td> Sabado 17 de Agosto </td><td> 09:45 - 11:15 </td><td>Seguridad Sistemas</td><td>-</td></tr>
 <tr><td> Sabado 17 de Agosto </td><td> 11:15 - 11:30 </td><td>Recreo</td></tr>
