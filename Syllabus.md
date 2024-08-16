@@ -45,8 +45,8 @@ Identificar los riesgos inherentes a las parametrizaciones inseguras en los prin
 
 ## Evaluación
 
-- Evaluación parcial 1: 50%. Prueba escrita individual - Fecha y hora:
-- Evaluación parcial 2: 50%. Prueba escrita individual - Fecha y hora:
+- Evaluación parcial 1: 40%. Prueba escrita individual - Fecha y hora:
+- Labs/Homework/Papers 2 (60%)
 
 ***
 ## Requisitos de aprobación
@@ -58,7 +58,4 @@ Identificar los riesgos inherentes a las parametrizaciones inseguras en los prin
 ***
 ## Nota final de la asignatura
 
-La nota final de la asignatura se compone de las siguientes evaluaciones:
-
-- Evaluación parcial 1 (40%)
-- Labs/Homework/Papers 2 (60%)
+La nota final de la asignatura se compone de Eval Parcial 40%+ Lab/hmwk 60%
