@@ -370,13 +370,5 @@ Sujetos/objetos pueden ser:
 
 [Guideline for a healthy information system in 42 measures](https://cyber.gouv.fr/en/publications/guideline-healthy-information-system-42-measures)
 
-[Instalacion Kerberos v5](https://uit.stanford.edu/service/kerberos)
 
-[Abusing MS Kerberos](https://www.blackhat.com/docs/us-14/materials/us-14-Duckwall-Abusing-Microsoft-Kerberos-Sorry-You-Guys-Don't-Get-It.pdf)
-
-[Docker Security Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Docker_Security_Cheat_Sheet.html)
-
-[A Detailed Look at RFC 8446 ](https://blog.cloudflare.com/rfc-8446-aka-tls-1-3/)
-
-[Seguridad en DNS](https://github.com/pumanzor/ssec2024/blob/main/files/dns_sec.md)
 ***
