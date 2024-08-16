@@ -7,8 +7,12 @@
 <tr><td> Sabado 17 de Agosto </td><td> 11:30 - 13:00 </td><td>Seguridad Sistemas</td><td><a href="">Homework 1</a></td></tr>
 <tr><td>-</td><td> - </td><td> - </td></tr>
 <tr><td>Sabado 31 de Agosto</td><td> 08:00 - 09:30 </td><td> Seguridad Sistemas </td><td><a href=" ">Lectura2 </a></td></tr>
-<tr><td>Sabado 31 de Agosto</td><td> 20:00 - 20:15 </td><td> Recreo </td></tr>
-<tr><td>Sabado 31 de Agosto</td><td> 20:15 - 21:45 </td><td> Seguridad Sistemas </td><td><a href="https://github.com/pumanzor/ssec2024/blob/main/files/Linux_Security_Basic_.pdf">Linux Sec Basics</a> | <a href=https://github.com/pumanzor/ssec2024/blob/main/files/homework2.pdf>Homework2</a></td></tr>
+<tr><td>Sabado 31 de Agosto</td><td> 09:30 - 09:45 </td><td> Recreo </td></tr>
+<tr><td>Sabado 31 de Agosto</td><td> 09:45 - 11:15 </td><td> Seguridad Sistemas </td><td><a href="https://github.com/pumanzor/ssec2024/blob/main/files/Linux_Security_Basic_.pdf">Linux Sec Basics</a> | <a href=https://github.com/pumanzor/ssec2024/blob/main/files/homework2.pdf>Homework2</a></td></tr>
+<tr><td> Sabado 31 de Agosto </td><td> 11:15 - 11:30 </td><td>Recreo</td></tr>
+<tr><td> Sabado 31 de Agosto </td><td> 11:30 - 13:00 </td><td>Seguridad Sistemas</td><td><a href="">Lectura 2</a></td></tr>
+
+
 <tr><td>-</td><td> - </td><td> - </td></tr>
 <tr><td>Miercoles 5 de junio</td><td> 18:30 - 20:00 </td><td> Seguridad Sistemas </td><td><a href=https://github.com/pumanzor/ssec2024/wiki/Lectura-3>Lectura 3</a></td></tr>
 <tr><td>Miercoles 5 de junio</td><td> 20:00 - 20:15 </td><td> Recreo </td></tr>
