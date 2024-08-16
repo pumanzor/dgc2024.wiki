@@ -21,9 +21,10 @@ Principios de Seguridad, Thread Model,
 
 1. Computer Security Foundations.
 2. Principios de Diseño en sistemas 
-3. IAM
-4. Kerberos
-5. SELinux
+3. Modelos de seguridad
+4. IAM
+5. Kerberos
+6. SELinux
 
 ***
 
