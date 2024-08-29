@@ -1,3 +1,6 @@
+[Principles-of-Computer-System-Design](https://github.com/pumanzor/dgc2024/blob/main/files/Principles%20of%20Computer%20System%20Design.pdf)
+
+***
 
 [Securing Research Infrastructure for Advanced AI](https://github.com/pumanzor/ssec2024/blob/main/files/openai_sec.pdf)
 
