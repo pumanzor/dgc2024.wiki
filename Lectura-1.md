@@ -354,13 +354,6 @@ Sujetos/objetos pueden ser:
 ![](https://github.com/pumanzor/netsec/blob/master/imgs/matrixos1.png)
 
 
-
-2. Protocolos de seguridad
-
-3. Despliegue de sistemas operativos, contenedores y VMs
-
-4. Bases de datos y seguridad
-
 ***
 ### Referencias Tecnicas
 
