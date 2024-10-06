@@ -97,3 +97,19 @@ Un cliente solicita acceso a un servidor de aplicaciones (servicio) presentando 
 * The Application Server extracts the Privilege Attribute Certificate (PAC) from the service ticket to verify its contents with a domain controller.
 
 Validation of the ticket and PAC happens only when the TGT is older than 20 minutes
+
+***
+
+## Kerberos Unix
+
+**keytab**
+
+Además de almacenar cuentas de usuario y sus contraseñas, los servidores Kerberos (KDCs) almacenan cuentas y claves (similares a contraseñas) para los sistemas. Esas cuentas y claves se utilizan como parte del proceso de autenticación para verificar qué usuario se está conectando a un servicio de red. Estas cuentas generalmente se denominan "principales de servicio".
+
+Cada servicio de red al que un usuario pueda autenticarse necesita tener un principal de servicio con una clave correspondiente. El servicio de red debe tener una copia de esa clave en el sistema para poder verificar la identidad del usuario. Esa clave se almacena en un archivo especialmente formateado llamado keytab. Un archivo keytab puede almacenar múltiples claves, ya sea varias claves para el mismo principal de servicio o incluso claves para varios principales de servicio diferentes. En un sistema UNIX, puedes ver el contenido de un keytab con el comando klist -k.
+
+Las aplicaciones que necesitan autenticarse a los servicios de red de manera automatizada también necesitan tener principales de servicio y claves en un keytab. Por ejemplo, cualquier proceso que escriba en un directorio protegido en AFS necesita tener un principal de servicio que pueda usar para autenticarse en AFS.
+
+Debido a la forma en que funciona Kerberos, un servicio de red necesita tener una clave separada para cada tipo de cifrado que admita. Actualmente, admitimos cifrado AES de 256 bits (el más fuerte y moderno, pero aún no universalmente soportado), triple-DES y, por compatibilidad heredada (que será eliminada progresivamente), DES. La mayoría de los principales de servicio tendrán, por lo tanto, tres claves, una para cada tipo de cifrado. Kerberos selecciona automáticamente la clave más fuerte admitida tanto por el cliente como por el servidor, por lo que normalmente no es necesario preocuparse por este detalle de implementación.
+
+En resumen, un principal de servicio es una cuenta, una identidad, almacenada en Kerberos para una aplicación en particular. Ese principal de servicio tiene una o más claves, similares a contraseñas. Esas claves se almacenan en el servidor donde se ejecuta el servicio en un archivo llamado keytab, que puedes ver con el comando klist -k
